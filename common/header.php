@@ -17,5 +17,3 @@
 <div class="text-center">
     <h1 class="m-3">Address Book</h1>
 </div>
-
-</body>
