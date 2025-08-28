@@ -71,5 +71,5 @@
     </div>
 
 </div>
-</body>
-</html>
+
+<?php require_once('common/footer.php'); ?>
